@@ -1,7 +1,7 @@
 # Global Hash Table Strike Back
-The repository contains the code and data for our paper (pending review): 
+The repository contains the code and data for our paper accepted to VLDB 2026: 
 
-Daniel Xue and Ryan Marcus. 2025. [Global Hash Tables Strike Back! An Analysis of Parallel GROUP BY Aggregation](https://arxiv.org/abs/2505.04153). arXiv:2505.04153 [cs]
+Daniel Xue and Ryan Marcus. 2025. Global Hash Tables Strike Back! An Analysis of Parallel GROUP by Aggregation. Proc. VLDB Endow. 19, 3 (November 2025), 523–535. [https://doi.org/10.14778/3778092.3778110](https://doi.org/10.14778/3778092.3778110)
 
 ## Contents
 This repository contains various interchangeable implementations for our two described stages of fully concurrent group aggregation as well as for partitioned group aggregation. The project is organized as followed:
